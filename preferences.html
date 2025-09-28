@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prefences</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="section" data-section="preferences-panel" style="display:auto">
+        <h3 style="margin:0 0 10px 0">Preferences</h3>
+        <div class="grid cols-2">
+            <div>
+                <label for="currency">Currency</label>
+                <select id="currency">
+                    <option>GMD </option>
+                    <option>USD — $</option>
+                    <option>GBP — £</option>
+                </select>
+            </div>
+            <div>
+                <label for="language">Language</label>
+                <select id="language">
+                    <option>English</option>
+                    <option>Español</option>
+                    <option>Français</option>
+                </select>
+            </div>
+        </div>
+    
+        <div style="margin-top:12px" class="list">
+            <div class="list-item">
+                <div>Dark theme</div><label class="switch"><input id="theme-toggle" type="checkbox" checked><span
+                        class="knob"></span></label>
+            </div>
+            <div class="list-item">
+                <div>Show size guide on product pages</div><label class="switch"><input id="sizeguide" type="checkbox"
+                        checked><span class="knob"></span></label>
+            </div>
+        </div>
+    
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

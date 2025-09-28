@@ -1,0 +1,133 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    font-size: larger;
+    font-size: 20px;
+    word-spacing: 60px;
+
+}
+.search { display: flex;
+    align-items: left;
+    font-size: 20px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 5px;
+    width: 300px;
+    margin-top: 20px;
+    width: 500px;
+    position: relative; top: 50px;
+}
+.search1 {display: flex; 
+align-items: left;
+margin-left: 255px;
+background-color: #333;
+color: #fff;
+border: none;
+font-size: 16px;
+cursor: pointer;
+padding: 10px 20px;
+position: relative;
+left:175px; top: 10px;
+border-radius: 10px;
+text-shadow: #555;
+box-shadow: 2px 4px 6px rgba(0, 0, 0, 0.2);
+
+}
+h1 {color: limegreen; position: relative; ;
+ border-radius: 10px; padding: 10px;
+text-shadow: 20px 10px 20px; height: 20px;
+font-style: italic; font-size: 50px;
+position: relative; bottom: 50px;
+text-align: center;}
+
+
+header nav  {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 700px;
+    height: 10px;
+}
+ul li {list-style:none ;
+margin: 0;
+font-size: 30px;
+position: relative; top: 10px; right: 200px;text-shadow: 20px 10px 10px;
+
+
+
+}
+.home {position: relative; bottom: 20px; right: 30px;
+}
+header nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+.settings-img{ width: 50px; height: 50px;
+padding: 10px;
+margin: auto;
+margin-left: 30px;
+position: absolute; bottom: 100px; left: 900px;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.product {
+    margin: 30px;
+    padding: 20px;
+    border: 1px solid rgb(240, 240, 240);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 700px;
+}
+
+.product img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.add-to-cart {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-to-cart:hover {
+    background-color: #555;
+}
+
+#cart-list {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#cart-items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#cart-items, li {
+    margin-bottom: 10px;
+}
+body {background: linear-gradient(red, orange,pink );}
+main {width: 10px;}

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Account Settings — YourBrand</title>
+  <meta name="description" content="Account and store settings for YourBrand online clothing store." />
+  <link rel="stylesheet" href="style2.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="script1.js">
+  
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar card">
+      <div class="brand">
+        <div class="logo">YB</div>
+        <div>
+          <h3>YourBrand</h3>
+          <p>Clothing · Style · You</p>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Settings navigation">
+        <button class="active" data-section="account">Account</button>
+        <a href="shipping.html" class="all"><button data-section="shipping.">Shipping</button></a>
+        <a href="payment.html" class="all"><button data-section="payment">Payment</button></a>
+        <a href="notification.html" class="all"><button data-section="notification.html">Notifications</button></a>
+        <a href="preferences.html" class="all"><button data-section="preferences">Preferences</button></a>
+        <a href="security.html" class="all"><button data-section="security">Security</button></a>
+      </nav>
+
+      <div style="margin-top:18px" class="list small">
+        <div class="list-item"><div>Member since</div><div>Mar 2025</div></div>
+        <div class="list-item"><div>Orders</div><div>0</div></div>
+      </div>
+
+      <footer class="small">Need help? <a href="contact.html" style="color:var(--accent-2);text-decoration:none">Contact support</a></footer>
+    </aside>
+
+    <main class="card">
+      <div class="card-grid">
+        <section id="main-panel">
+          <header style="display:flex;justify-content:space-between;align-items:start">
+            <div>
+              <h2>Account settings</h2>
+              <p class="lead">Manage your profile, addresses, payment methods, and privacy settings.</p>
+            </div>
+            <div class="row">
+              <button class="btn ghost" id="preview-store" title="Open your store in a new tab">Preview store</button>
+              <button class="btn primary" id="save-all">Save changes</button>
+            </div>
+          </header>
+
+          <form id="settings-form" novalidate>
+            
+            <div class="section" data-section="account-panel">
+              <h3 style="margin:0 0 10px 0">Personal info</h3>
+              <div class="grid cols-2">
+                <div>
+                  <label for="fullName">Full name</label>
+                  <input id="fullName" name="fullName" type="text" placeholder="insert name" required />
+                </div>
+                <div>
+                  <label for="displayName">Display name</label>
+                  <input id="displayName" name="displayName" type="text" placeholder="John" />
+                </div>
+                <div>
+                  <label for="email">Email address</label>
+                  <input id="email" name="email" type="email" placeholder="your@gmail.com" required />
+                </div>
+                <div>
+                  <label for="phone">Phone number</label>
+                  <input id="phone" name="phone" type="text" placeholder="+220123456" />
+                </div>
+              </div>
+
+              <div style="margin-top:12px">
+                <label for="bio">Store bio (shown on your profile)</label>
+                <textarea id="bio" name="bio" rows="3" placeholder="A short line about your style or brand"></textarea>
+              </div>
+            </div>
+
+            
+<script src="script1.js"></script>
+            
+  
+</body>
+
+
+</html>
+
+</body>
+</html>
